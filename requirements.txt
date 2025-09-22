@@ -1,0 +1,9 @@
+# No external dependencies required!
+# This project uses only Python built-in modules:
+# - tkinter (GUI - built into Python)
+# - random (password generation)
+# - string (character constants)  
+# - re (basic pattern matching)
+
+# All dependencies are included with Python standard library
+# Just run: python main.py
